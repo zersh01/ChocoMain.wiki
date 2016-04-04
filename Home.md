@@ -1,4 +1,4 @@
-                                             Welcome to the ChocoMaint wiki!
+                                    Welcome to the ChocoMaint wiki!
 ## This program can help you create/edit .nuspec files
 ![](https://github.com/zersh01/ChocoMain/blob/master/Chocolatey_chocomaint/wiki/Screenshot_1.png?raw=true)
 
